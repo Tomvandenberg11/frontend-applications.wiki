@@ -6,6 +6,10 @@
 
 ## Functies
 
+### Routing
+
 ## Packages
+
 ### StyledComponents
+
 ### D3

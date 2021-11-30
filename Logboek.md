@@ -46,3 +46,5 @@ Ik ben die dag verder gegaan met het schrijven van mijn documentatie over [React
 ### Donderdag 25 november
 
 Vandaag begonnen we de dag werr met een uitleg van Angelo. Deze keer ging het over Routing. Routing in React werkt anders dan Routing in 'gewone' HTML. Het is niet mogelijk om simpelweg een `<a>` element te gebruiken om naar een volgende pagina te gaan.
+
+Daarom is het noodzakelijk om `Routes` op te stellen in de `App.js`. Hierover vertel ik meer op de [React](https://github.com/Tomvandenberg11/frontend-applications/wiki/React) pagina.
