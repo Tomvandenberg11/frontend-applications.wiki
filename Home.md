@@ -4,7 +4,7 @@ Welcome to the frontend-applications wiki!
 
 ### Documentatie 👨🏻‍💻
 Hierin vertel ik meer over de inhoud en het gebruik van React.
-* [SVG](https://github.com/Tomvandenberg11/frontend-applications/wiki/React)
+* ###### [React](https://github.com/Tomvandenberg11/frontend-applications/wiki/React)
 
 ### Logboek 📒
 Hierin staat mijn logboek met de activiteiten die ik gedurende de laatste twee weken gedaan heb.
