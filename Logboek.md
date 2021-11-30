@@ -32,3 +32,17 @@ export default function App() {
   return <Name />
 }
 ```
+
+De naam is nu te zien in de applicatie en kan hergebruikt worden over de rest van de website.
+
+Verder ben ik vandaag verder gegaan met het lezen en expirimenteren met React en de Components. Ook heb ik de plugin `StyledComponents` geinstalleerd en uitgeprobeerd. Hier vertel ik meer over op de [React](https://github.com/Tomvandenberg11/frontend-applications/wiki/React) pagina.
+
+### Woensdag 24 november
+
+Vandaag begonnen we de dag met uitleg van Angelo over D3 in React. Hij maakte hier met gebruik van D3 een Barchart in React. Hierin werd mij duidelijk dat het principe ten opzichte van D3 zonder React niet veel verschilt. De werking is in principe hetzelfde. Het enige verschil is dat D3 nu via de D3 package geinstalleerd kan worden in plaats van met de D3 script link.
+
+Ik ben die dag verder gegaan met het schrijven van mijn documentatie over [React](https://github.com/Tomvandenberg11/frontend-applications/wiki/React).
+
+### Donderdag 25 november
+
+Vandaag begonnen we de dag werr met een uitleg van Angelo. Deze keer ging het over Routing. Routing in React werkt anders dan Routing in 'gewone' HTML. Het is niet mogelijk om simpelweg een `<a>` element te gebruiken om naar een volgende pagina te gaan.
