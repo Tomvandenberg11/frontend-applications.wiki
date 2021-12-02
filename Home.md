@@ -7,10 +7,11 @@ Welcome to the frontend-applications wiki!
 Hierin vertel ik meer over de inhoud en het gebruik van React.
 
 - [React](https://github.com/Tomvandenberg11/frontend-applications/wiki/React)
-
-Hierin staat onder andere mijn logboek met de activiteiten die ik gedurende de laatste twee weken gedaan heb.
+- [Bronnen](https://github.com/Tomvandenberg11/frontend-applications/wiki/Bronnen)
 
 ### Notities 📒
+
+Hierin staat onder andere mijn logboek met de activiteiten die ik gedurende de laatste twee weken gedaan heb.
 
 - [Logboek](https://github.com/Tomvandenberg11/frontend-applications/wiki/Logboek)
 - [Peer feedback](https://github.com/Tomvandenberg11/frontend-applications/wiki/Peerfeedback)

@@ -3,6 +3,7 @@
 ### Documentatie 👨🏻‍💻
 
 - [React](https://github.com/Tomvandenberg11/frontend-applications/wiki/React)
+- [Bronnen](https://github.com/Tomvandenberg11/frontend-applications/wiki/Bronnen)
 
 ### Notities 📒
 

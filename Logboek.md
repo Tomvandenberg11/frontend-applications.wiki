@@ -71,4 +71,14 @@ Vandaag ben ik verder gegaan met de documentatie. Ik heb mijn logboek verder uit
 
 ### Woensdag 1 december
 
-Vandaag begonnen we de dag met een uitleg van Angelo over performance van de app.
+Vandaag begonnen we de dag met een uitleg van Angelo over performance van de app. Hij legde ons uit hoe met behulp van de console de performance van een website gemeten kan worden.
+
+Daarna ben ik naar Angelo gegaan voor hulp. Ik kreeg steeds dezelfde foutmeldingen, zoals `scaleBand is not a funtion`. Hij zei dat het niet aan mijn code kon liggen, waarna we hebben gekeken naar de `package.json`. Daar kwamen we erachter dat ik op een een of andere manier een `d3` versie van 8 jaar oud had. Na het verwijderen van de `d3` package en het herinstalleren, kreeg ik de foutmelding niet meer waardoor ik verder kon met mijn project.
+
+Later heb ik mijn applicatie online gezet. Eerst heb ik het een aantal keren geprobeerd met Netlify, maar daar kreeg ik alleen maar errors. Daarna heb ik het geprobeerd met Vercel, waarna het gelukkig wel lukte. Het proces is heel eenvoudig. Vercel heeft alleen toegang tot de GitHub repo nodig, waarna Vercel zelf alle instellingen goed zet en online zet.
+
+### Donderdag 2 december
+
+Vandaag heb ik een aantal code opschoningen gedaan. Ook heb ik peer-feedback gegeven aan Bas. Daarna heb ik mijn wiki verder uitgewerkt en afgemaakt. Ik heb ook nog een aantal aanpassingen aan mijn code gedaan om de code wat effectiever en netter te maken.
+
+Daarna heb ik de documentatie volledig afgerond.
