@@ -48,9 +48,9 @@ Dit zorgt ervoor dat `count` een variabele is die in het hele component aangeroe
 ```
 const [count, setCount] = useState(0);
 
-  useEffect(() => {
-    document.title = `You clicked ${count} times`
-  })
+useEffect(() => {
+  document.title = `You clicked ${count} times`
+})
 ```
 
 ### Routing
