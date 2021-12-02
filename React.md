@@ -27,6 +27,32 @@ Hierna wordt de React app gemaakt. Dit kan een aantal minuten duren, omdat er vr
 
 ## Functies
 
+### Hooks
+
+Hooks is een vrij nieuwe toevoeging aan React. Hooks maken het mogelijk om states en andere React functies te gebruiken zonder dat er een class geschreven hoeft te worden.
+
+#### useState
+
+`useState` zorgt ervoor dat een variabele kan worden opgeslagen.
+
+```
+  const [count, setCount] = useState(0);
+```
+
+Dit zorgt ervoor dat `count` een variabele is die in het hele component aangeroepen kan worden. De variabele kan aangepast worden door `setCount(1)`. Hierdoor verandert de eerste variabale, `count`, ook naar 1.
+
+#### useEffect
+
+`useEffect` zorgt ervoor dat een functie of een deel van een functie opnieuw geredered kan worden. Deze `useEffect` kan voortdurent vernieuwd worden, maar het kan ook vernieuwd worden als er een andere variabele verandert.
+
+```
+const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    document.title = `You clicked ${count} times`
+    })
+```
+
 ### Routing
 
 Routing in React werkt anders dan in `HTML` en `CSS`. Er dient een nieuwe pachage geinstalleerd te worden, namelijk `react-router-dom`. Hierin staan een aantal componeten die nodig zijn om de Routing werkend te maken.

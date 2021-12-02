@@ -13,7 +13,4 @@
 
 - [Evaluatie](https://github.com/Tomvandenberg11/frontend-applications/wiki/Evaluatie)
 
-
-
-
 [Bronnen](https://github.com/Tomvandenberg11/frontend-applications/wiki/Bronnen)
