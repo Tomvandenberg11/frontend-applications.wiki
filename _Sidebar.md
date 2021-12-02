@@ -3,7 +3,6 @@
 ### Documentatie 👨🏻‍💻
 
 - [React](https://github.com/Tomvandenberg11/frontend-applications/wiki/React)
-- [Bronnen](https://github.com/Tomvandenberg11/frontend-applications/wiki/Bronnen)
 
 ### Notities 📒
 
@@ -13,3 +12,8 @@
 ### Evaluatie 📝
 
 - [Evaluatie](https://github.com/Tomvandenberg11/frontend-applications/wiki/Evaluatie)
+
+
+
+
+[Bronnen](https://github.com/Tomvandenberg11/frontend-applications/wiki/Bronnen)
