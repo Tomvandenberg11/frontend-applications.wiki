@@ -45,12 +45,14 @@ Dit zorgt ervoor dat `count` een variabele is die in het hele component aangeroe
 
 `useEffect` zorgt ervoor dat een functie of een deel van een functie opnieuw geredered kan worden. Deze `useEffect` kan voortdurent vernieuwd worden, maar het kan ook vernieuwd worden als er een andere variabele verandert.
 
+De `useEffect` wordt nu alleen uitgevoerd als de variabele `count` verandert. 
+
 ```
 const [count, setCount] = useState(0);
 
 useEffect(() => {
   document.title = `You clicked ${count} times`
-})
+}, [count])
 ```
 
 ### Routing
