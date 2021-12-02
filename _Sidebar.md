@@ -8,7 +8,7 @@
 ### Notities 📒
 
 - [Logboek](https://github.com/Tomvandenberg11/frontend-applications/wiki/Logboek)
-- [Peer feedback](https://github.com/Tomvandenberg11/frontend-applications/wiki/Peerfeedback)
+- [Peer feedback](https://github.com/Tomvandenberg11/frontend-applications/wiki/Peer-feedback)
 
 ### Evaluatie 📝
 
