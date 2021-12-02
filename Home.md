@@ -7,7 +7,6 @@ Welcome to the frontend-applications wiki!
 Hierin vertel ik meer over de inhoud en het gebruik van React.
 
 - [React](https://github.com/Tomvandenberg11/frontend-applications/wiki/React)
-- [Bronnen](https://github.com/Tomvandenberg11/frontend-applications/wiki/Bronnen)
 
 ### Notities 📒
 
@@ -21,3 +20,6 @@ Hierin staat onder andere mijn logboek met de activiteiten die ik gedurende de l
 Hierin staat wat ik vond over de het vak en wat ik heb geleerd.
 
 - [Evaluatie](https://github.com/Tomvandenberg11/frontend-applications/wiki/Evaluatie)
+
+
+[Bronnen](https://github.com/Tomvandenberg11/frontend-applications/wiki/Bronnen)
